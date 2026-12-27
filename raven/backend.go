@@ -30,7 +30,7 @@ func init() {
 // CaptureErrors sets the name of the project so that when events are
 // sent to sentry they are tagged as coming from the given
 // project. It then sets up the connection to sentry and begins
-// to send any errors recieved over comm to sentry.
+// to send any errors received over comm to sentry.
 // It panics if a client could not be initialized.
 func CaptureErrors(project, dsn string, comm <-chan glog.Event) {
 	projectName = project
@@ -46,7 +46,7 @@ func CaptureErrors(project, dsn string, comm <-chan glog.Event) {
 	}
 }
 
-// CaptureErrorsAltDsn allows you to have errors sent to one of multiple dsn targes.
+// CaptureErrorsAltDsn allows you to have errors sent to one of multiple dsn targets.
 // It sets up a connection to sentry for each of the given dsn URIs.
 //
 // To tag an event with a dsn:
